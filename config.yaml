@@ -1,0 +1,10 @@
+app:
+  name: SentinelPay
+  environment: development
+  max_upload_mb: 100
+risk:
+  low_upper: 39
+  medium_upper: 64
+  high_upper: 84
+database:
+  url: sqlite:///sentinelpay.db
